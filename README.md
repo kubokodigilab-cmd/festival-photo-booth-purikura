@@ -1,0 +1,1 @@
+# festival-photo-booth-purikura
